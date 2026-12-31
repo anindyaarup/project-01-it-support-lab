@@ -1,1 +1,1 @@
-# project-01-it-support-lab
+# Project 1 - Small Business IT Support Lab
